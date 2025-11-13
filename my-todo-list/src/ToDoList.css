@@ -1,0 +1,57 @@
+body{
+    background-color: #505081;
+    font-family:Arial, Helvetica, sans-serif
+}
+
+#to-do-list-container {
+    text-align: center;
+    
+}
+
+ol{
+    margin-top: 10px;
+    list-style-position: inside;
+    border: 1px;
+    width: 50%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    ;
+    
+}
+
+h2{
+    text-align: center;
+    background-color: #8686AC;
+    width: 50%;
+    font-size: 3rem;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+    
+
+button{
+    font-size: 1.2rem;
+    margin-left: 20px;
+    background-color: #DBD4FF;
+}
+
+input{
+    font-size: 1.5rem;
+}
+
+li {
+    border: 1px solid black;
+    margin-bottom: 10px;
+    background-color: #8686AC;
+    border-radius: 4px;
+    font-size: 2rem;
+    
+    justify-content: space-between;
+    align-items: center;
+    color: black;
+}
